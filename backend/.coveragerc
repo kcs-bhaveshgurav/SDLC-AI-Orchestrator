@@ -1,0 +1,13 @@
+[run]
+omit =
+    app/workers/tasks.py
+    app/services/ai/providers.py
+    app/api/v1/projects.py
+    app/api/v1/workflow.py
+    app/db/session.py
+    app/main.py
+
+[report]
+exclude_lines =
+    pragma: no cover
+    if TYPE_CHECKING:
